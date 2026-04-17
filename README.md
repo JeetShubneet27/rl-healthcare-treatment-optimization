@@ -1,10 +1,10 @@
-# 🧠 RL-Based Treatment Optimization System
+# RL-Based Treatment Optimization System
 
 A reinforcement learning system that learns optimal treatment strategies using a simulated multi-dimensional patient environment.
 
 ---
 
-## 🚀 Overview
+## Overview
 
 This project models healthcare decision-making as a **sequential optimization problem**:
 
@@ -14,7 +14,7 @@ Instead of predicting outcomes, the system **learns what action to take next**.
 
 ---
 
-## ⚙️ Features
+## Features
 
 * Multi-feature patient state (glucose, BP, heart rate, BMI, age)
 * PPO-based reinforcement learning
@@ -24,15 +24,15 @@ Instead of predicting outcomes, the system **learns what action to take next**.
 
 ---
 
-## 📊 Results
+## Results
 
-* ✅ ~57% improvement over random baseline
-* ✅ Stable convergence toward target health state
-* ✅ Adaptive decision-making behavior
+*  ~57% improvement over random baseline
+*  Stable convergence toward target health state
+*  Adaptive decision-making behavior
 
 ---
 
-## 🧪 Demo
+## Demo
 
 Run:
 
@@ -48,7 +48,7 @@ Glucose: 200 → 110 → 100 (stabilizing)
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 pip install -r requirements.txt
@@ -57,19 +57,19 @@ python main.py
 
 ---
 
-## 🧠 Key Insight
+##  Key Insight
 
 Traditional ML predicts outcomes.
 This system learns **optimal decisions over time**.
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This is a simulation-based prototype and not intended for real clinical use.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Shubneet
